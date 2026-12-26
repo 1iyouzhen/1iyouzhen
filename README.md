@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Youzhen Li
+# Hi, I'm Youzhen Li 👋
 
 Exploring model principles and efficient inference.
 
@@ -13,7 +13,7 @@ Exploring model principles and efficient inference.
 
 ---
 
-# Exploring
+## Exploring
 
 **LLMs** — Model architectures, training, and reasoning.
 
