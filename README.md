@@ -17,16 +17,10 @@ I keep learning through reading, experimentation and practice, ranging from mode
 
 ---
 
-### 🔭 Exploring
+### Exploring
 
 - **LLM Principles**: Understand model architectures, training methods and inference mechanisms, and deepen comprehension through paper reading and code experiments.
 - **AI Infra**: Focus on LLM serving, KV Cache, request scheduling and parallel computing, and explore trade-offs among performance, resource utilization and algorithm feasibility.
-
-### 🌱 Study
-
-**Read → Implement → Measure → Reflect**
-
-I hope to gradually translate my understanding of the model and system into verifiable practices.
 
 ---
 
