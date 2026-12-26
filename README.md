@@ -11,8 +11,6 @@ Exploring model principles and efficient inference.
 
 </div>
 
----
-
 ## Exploring
 
 **LLMs** — Model architectures, training, and reasoning.
