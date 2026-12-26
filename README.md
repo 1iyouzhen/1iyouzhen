@@ -1,6 +1,6 @@
 <div align="center">
 
-# Youzhen Li
+# Hi, I'm Youzhen Li
 
 Exploring model principles and efficient inference.
 
@@ -13,12 +13,9 @@ Exploring model principles and efficient inference.
 
 ---
 
+# Exploring
+
 **LLMs** — Model architectures, training, and reasoning.
 
-**AI Infra** — LLM serving, KV cache, scheduling, and parallel computing.
+**AI Infra** — LLM serving, KV cache, scheduling, Kernel and parallel computing.
 
----
-
-<div align="center">
-<sub>Read → Implement → Measure → Reflect</sub>
-</div>
